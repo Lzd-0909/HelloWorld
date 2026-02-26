@@ -1,0 +1,19 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block mainbody %}
+<div class="container mt-5">
+    <h1 class="text-center text-primary">{{ hello }}<img src="{% static 'images/testimg.png' %}" alt="测试图片"></h1>
+
+    <!-- 示例：使用 Bootstrap 组件 -->
+    <div class="card mt-4">
+        <div class="card-header">
+            Bootstrap 示例
+        </div>
+        <div class="card-body">
+            <p class="card-text">这是一个使用 Bootstrap 样式的卡片组件。</p>
+            <button type="button" class="btn btn-primary">Bootstrap 按钮</button>
+        </div>
+    </div>
+</div>
+{% endblock %}
